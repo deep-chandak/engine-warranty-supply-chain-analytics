@@ -32,10 +32,10 @@ In engine manufacturing, rising warranty costs and chronic supplier delays often
 ## Dashboard Preview
 
 ### Page 1 — Supply Chain Health (Supplier Delivery & OTIF)
-![Supply Chain Health Dashboard](dashboard/dashboardpage1.png)
+![Supply Chain Health Dashboard](dashboardpage1.png)
 
 ### Page 2 — Warranty Root Cause (Plant, Shift & Sensor Diagnostics)
-![Warranty Root Cause Dashboard](dashboard/dashboardpage2.png)
+![Warranty Root Cause Dashboard](dashboardpage2.png)
 
 ---
 
