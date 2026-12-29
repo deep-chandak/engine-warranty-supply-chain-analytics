@@ -68,7 +68,7 @@ In engine manufacturing, rising warranty costs and chronic supplier delays often
 | **Top 10 Worst Batches** | `99 / 150` engines (`66.0%`) | All `10` batches (`1%` of total) came from `Phaltan_Megasite — Night`, totaling `₹4.13M` (`4.46%` of COPQ). |
 
 ### Root-Cause Isolation (Confounder Check)
-Cross-checking `delivery_status`, `supplier_id`, `part_type`, and `line_group` in `sql/03_root_cause_isolation.sql` shows:
+Cross-checking `delivery_status`, `supplier_id`, `part_type`, and `line_group` in `03_root_cause_isolation.sql` shows:
 1. **Plant/Shift Effect (Primary):** Every supplier spikes `+25.8` to `+34.2` percentage points on `Phaltan_Megasite — Night` (`42.40%` vs. `12.26%` across the other 8 lines).
 2. **`Vendor_TurboTech × Turbocharger` Defect Premium (Secondary):** On normal lines, `Vendor_TurboTech` Turbocharger batches fail at `16.45%` (`422 / 2,565`) vs. `11.36%` (`201 / 1,770`) for the other 4 suppliers' Turbochargers (`+5.09` pts, *p* = 3.2 × 10⁻⁶). On `EGR Valve` batches, there is no gap (`12.04%` vs. `12.31%`, *p* = 0.94).
 3. **No Delay-to-Claim Link:** Excluding `Vendor_TurboTech`, delayed shipments do not show higher claim rates than on-time shipments—neither on normal lines (`9.84%` vs. `11.51%`) nor on `Phaltan_Megasite — Night` (`39.11%` vs. `41.33%`). *(Delivery status flags late arrival `actual_delivery_date > promised_date`.)*
