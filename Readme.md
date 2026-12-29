@@ -41,25 +41,19 @@ In engine manufacturing, rising warranty costs and chronic supplier delays often
 
 ## Repository Structure
 
-```text
-├── data/
-│   ├── shipments.csv                 # 2,000 inbound supplier shipments (2024-06 to 2025-10)
-│   ├── production_batches.csv        # 1,000 batches across 3 plants x 3 shifts (15 engines/batch)
-│   ├── engine_telematics.csv         # 15,000 engine sensor & operating-hour logs
-│   └── warranty_claims.csv           # 2,468 warranty claims (2024-07 to 2026-08; max 1/engine)
-├── script/
-│   └── generate_data.py              # Synthetic relational CSV generator (numpy, pandas)
-├── sql/
-│   ├── 01_schema.sql                 # MySQL 8.0 DDL (PK/FK, CHECK constraints, 3 indexes)
-│   ├── 02_load_data.sql              # Bulk CSV import via LOAD DATA LOCAL INFILE
-│   ├── 02_kpi_analysis.sql           # 5 core KPI queries (CTEs, JOINs, window functions)
-│   └── 03_root_cause_isolation.sql   # COPQ audit, part mix, delay vs. on-time & supplier isolation
-├── dashboard/
-│   ├── Engine_Warranty_Analytics.pbix
-│   ├── dashboardpage1.png
-│   └── dashboardpage2.png
+├── shipments.csv                   # 2,000 inbound supplier shipments (2024-06 to 2025-10)
+├── production_batches.csv          # 1,000 batches across 3 plants x 3 shifts (15 engines/batch)
+├── engine_telematics.csv           # 15,000 engine sensor & operating-hour logs
+├── warranty_claims.csv             # 2,468 warranty claims (2024-07 to 2026-08; max 1/engine)
+├── generate_data.py                # Synthetic relational CSV generator (numpy, pandas)
+├── 01_schema.sql                   # MySQL 8.0 DDL (PK/FK, CHECK constraints, 3 indexes)
+├── 02_load_data.sql                # Bulk CSV import (update <repo_path> & enable local_infile)
+├── 02_kpi_analysis.sql             # 5 core KPI queries (CTEs, JOINs, window functions)
+├── 03_root_cause_isolation.sql     # COPQ audit, part mix, delay vs. on-time & supplier isolation
+├── Engine_Warranty_Analytics.pbix  # 2-page interactive Power BI report
+├── dashboardpage1.png
+├── dashboardpage2.png
 └── README.md
-```
 
 ---
 
