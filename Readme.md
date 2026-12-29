@@ -98,8 +98,3 @@ Cross-checking `delivery_status`, `supplier_id`, `part_type`, and `line_group` i
 
 ---
 
-## How to Reproduce
-1. Run `sql/01_schema.sql` in MySQL 8.0+ to create `engine_warranty_analytics`, tables, constraints, and indexes.
-2. Update `<repo_path>/data/` in `sql/02_load_data.sql` to your local `data/` directory (enable `OPT_LOCAL_INFILE=1` in MySQL Workbench and change `'\r\n'` to `'\n'` on macOS/Linux), then run parent-to-child imports.
-3. Run `sql/02_kpi_analysis.sql` and `sql/03_root_cause_isolation.sql` to reproduce every KPI and isolation check.
-4. Open `dashboard/Engine_Warranty_Analytics.pbix` in Power BI Desktop and re-point CSV paths under **Transform data → Data source settings** if needed.
