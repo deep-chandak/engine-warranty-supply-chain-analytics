@@ -39,8 +39,7 @@ In engine manufacturing, rising warranty costs and chronic supplier delays often
 
 ---
 
-## Repository Structure
-
+```text
 ├── shipments.csv                   # 2,000 inbound supplier shipments (2024-06 to 2025-10)
 ├── production_batches.csv          # 1,000 batches across 3 plants x 3 shifts (15 engines/batch)
 ├── engine_telematics.csv           # 15,000 engine sensor & operating-hour logs
@@ -54,7 +53,7 @@ In engine manufacturing, rising warranty costs and chronic supplier delays often
 ├── dashboardpage1.png
 ├── dashboardpage2.png
 └── README.md
-
+```
 ---
 
 ## Verified Key Findings
